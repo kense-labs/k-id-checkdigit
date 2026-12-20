@@ -1,6 +1,6 @@
 # k-id-checkdigit
 
-K0195 · 通用校验位 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0195 · 通用校验位 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 通用校验位计算与验证引擎，支持 Luhn(0)、GS1 Mod-10(1) 与 ISO 7064 Mod-11-2(2) 三种标准校验算法。
 
@@ -11,7 +11,7 @@ K0195 · 通用校验位 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import id_checkdigit;`：
 
 ```sh
-k add kense-labs/k-id-checkdigit --version "^0.1.0"
+k add kense-labs/k-id-checkdigit --version "^0.1.1"
 k lock
 k audit
 ```
