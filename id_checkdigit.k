@@ -1,6 +1,6 @@
 namespace id_checkdigit;
 import std;
-import .internal.core;
+import .internal.id_checkdigit_core;
 
 struct CheckSpec {
     algo: i64 = 0,
@@ -17,15 +17,15 @@ fn check_digit(payload: const u8[:], algo: i64, digit: u8&) -> i64 {
     if algo < 0 || algo > 2 {
         return 1;
     }
-    if !core::is_digits(payload) {
+    if !id_checkdigit_core::is_digits(payload) {
         return 2;
     }
     if algo == 0 {
-        digit = core::luhn_check(payload);
+        digit = id_checkdigit_core::luhn_check(payload);
     } else if algo == 1 {
-        digit = core::gs1_check(payload);
+        digit = id_checkdigit_core::gs1_check(payload);
     } else {
-        digit = core::iso7064_mod11_2(payload);
+        digit = id_checkdigit_core::iso7064_mod11_2(payload);
     }
     return 0;
 }

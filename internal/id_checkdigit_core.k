@@ -1,4 +1,4 @@
-namespace core;
+namespace id_checkdigit_core;
 import std;
 
 fn is_digits(s: const u8[:]) -> bool {
