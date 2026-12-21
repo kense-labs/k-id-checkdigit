@@ -6,13 +6,13 @@ struct CheckSpec {
     algo: i64 = 0,
 }
 
-fn checkdigit_diagnostic(rc: i64) -> const u8[:] {
+inline fn checkdigit_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "unsupported checkdigit algorithm"; }
     return "payload must be non-empty ASCII digits";
 }
 
-fn check_digit(payload: const u8[:], algo: i64, digit: u8&) -> i64 {
+inline fn check_digit(payload: const u8[:], algo: i64, digit: u8&) -> i64 {
     digit = 0;
     if algo < 0 || algo > 2 {
         return 1;
@@ -30,7 +30,7 @@ fn check_digit(payload: const u8[:], algo: i64, digit: u8&) -> i64 {
     return 0;
 }
 
-fn verify_with_check(full: const u8[:], algo: i64, valid: bool&) -> i64 {
+inline fn verify_with_check(full: const u8[:], algo: i64, valid: bool&) -> i64 {
     valid = false;
     if full.len < 2 { return 2; }
     var d: u8 = 0;
