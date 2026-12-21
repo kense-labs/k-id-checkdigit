@@ -3,8 +3,14 @@
 建议导入名为 `id_checkdigit`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-check_digit(input, options) -> Result
-checkdigit_diagnostic(error) -> Diagnostic
+check_digit(payload: const u8[:], algo: i64, digit: u8&) -> i64
+verify_with_check(full: const u8[:], algo: i64, valid: bool&) -> i64
+append_check_digit(payload: const u8[:], algo: i64, out: u8[>..]&) -> i64
+is_valid_luhn(full: const u8[:]) -> bool
+is_valid_gs1(full: const u8[:]) -> bool
+is_valid_iso7064(full: const u8[:]) -> bool
+algo_name(algo: i64) -> const u8[:]
+checkdigit_diagnostic(rc: i64) -> const u8[:]
 ```
 
 | 契约 | 含义 |
