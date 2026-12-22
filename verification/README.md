@@ -1,19 +1,19 @@
 # 有限域契约验证
 
-- 实现提交 `37e4820e1d0e1687e9065cd7579e108f2a1425df`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `eb1b0b7d4a44f2ca3b73e4906657d8bd5ecf8f65`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为通用校验位计算与验证引擎，支持 Luhn(0)、GS1 Mod-10(1) 与 ISO 7064 Mod-11-2(2) 三种标准校验算法。
-- [独立判据及枚举](model.k) 生成 20 个观察值，期望为真的有 6 个，为假的有 14 个。
+- [独立判据及枚举](model.k) 生成 21 个观察值，期望为真的有 7 个，为假的有 14 个。
 - 输入边界为枚举算法编号 -1..3 与合法数字载荷及非数字载荷，验证算法范围校验与生成校验位后整串验签必通过。
-- 契约文件 SHA-256 为 `21836efba2c22f905ffc94a043f5822c811a790e43ccaf5ff5db999bfc72265a`。
+- 契约文件 SHA-256 为 `70ea5b20b791bb7d91722090f065149ddea6d1649a663eefd20034d2176c2901`。
 
 ## 结果
 
 ```text
-states: 39 generated, 20 distinct, 0 left on queue, depth 2
-actions (times enabled): Done=19 Evaluate=19
-VERDICT: PASS
 states: 41 generated, 21 distinct, 0 left on queue, depth 2
 actions (times enabled): Done=20 Evaluate=20
+VERDICT: PASS
+states: 43 generated, 22 distinct, 0 left on queue, depth 2
+actions (times enabled): Done=21 Evaluate=21
 VERDICT: PASS
 ```
 
