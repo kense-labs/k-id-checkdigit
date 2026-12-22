@@ -4,5 +4,12 @@
   "mutant": [
     "if algo < 0 || algo > 2",
     "if algo < 0 || algo > 1"
-  ]
+  ],
+  "verifiedBounds": {
+    "full": 21,
+    "prefix": 20,
+    "previousFull": 20,
+    "previousSource": "37e4820e1d0e1687e9065cd7579e108f2a1425df",
+    "preservedRowsSha256": "75d2a5eba9e9cce7280461beefafe7f1937f976b549abb5f01a5dda8dc0179dd"
+  }
 }
